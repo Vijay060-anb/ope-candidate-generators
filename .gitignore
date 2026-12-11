@@ -5,3 +5,4 @@ __pycache__/
 *.npy
 *.csv
 obd/open_bandit_dataset/
+*.pt
