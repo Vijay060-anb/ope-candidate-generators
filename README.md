@@ -1,8 +1,8 @@
 # Counterfactual evaluation of candidate generators
 
-**Report:** [docs/report.pdf](docs/report.pdf)
+**Report:** [docs/report.docx](docs/report.docx)
 
-**Report:** [docs/report.pdf](docs/report.pdf)
+**Report:** [docs/report.docx](docs/report.docx)
 
 Can a new candidate generator be judged from old logs, before an A/B test?
 This project tests the DM, IPS, SNIPS and Doubly Robust (DR) off-policy estimators
